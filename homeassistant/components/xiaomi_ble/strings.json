@@ -119,6 +119,11 @@
     }
   },
   "entity": {
+    "button": {
+      "set_time": {
+        "name": "Set date & time"
+      }
+    },
     "event": {
       "button": {
         "state_attributes": {
@@ -235,6 +240,14 @@
       "weight_non_stabilized": {
         "name": "Weight non-stabilized"
       }
+    }
+  },
+  "exceptions": {
+    "no_connectable_adapter": {
+      "message": "No Bluetooth adapter or proxy that can connect to {address} is in range."
+    },
+    "set_time_failed": {
+      "message": "Failed to set the time on {address}: {error}"
     }
   }
 }

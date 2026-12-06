@@ -1,0 +1,9 @@
+{
+  "entity": {
+    "button": {
+      "set_time": {
+        "default": "mdi:clock-edit-outline"
+      }
+    }
+  }
+}
